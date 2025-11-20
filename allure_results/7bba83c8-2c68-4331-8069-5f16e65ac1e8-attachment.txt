@@ -1,0 +1,2 @@
+{'email': 'user80568@mail.ru', 'password': 'password480', 'name': 'DESTROYER6661'}
+<Response [200]>
